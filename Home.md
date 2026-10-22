@@ -1,4 +1,4 @@
-## Welcome to the droso_variants wiki!
+## Welcome to the droso-variants wiki!
 
 This page hosts subsections on the right with code and information
 
